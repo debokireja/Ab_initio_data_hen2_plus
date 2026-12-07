@@ -1,3 +1,13 @@
+Dec7, 26
+Updated mrci data
+folder: ci_data
+ANGLES: 15 - 75 (15), Need to calculate: 0 and 90
+pes_ci_mrci.dat : MRCI 
+pes_ci_mrci_q.dat : MRCI+Q
+trsdipx.dat 
+trsdipz.dat
+
+
 Nov 25, 26
 Uploaded pes calculated using CASSCF
 ANGLES: 15 - 75 (15)
